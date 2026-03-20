@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "about": "O mnie",
+    "services": "Usługi",
+    "contact": "Kontakt",
+    "case_study": "Case Study",
+    "cta": "Porozmawiajmy",
+    "allServices": "Zobacz wszystkie usługi →",
+    "darkMode": "Tryb ciemny"
+  },
+  "services_menu": {
+    "websites": { "title": "Strony internetowe", "desc": "Nowoczesne strony firmowe i landing page" },
+    "ecommerce": { "title": "Sklepy e-commerce", "desc": "WooCommerce i Shopify gotowe do sprzedaży" },
+    "seo": { "title": "Pozycjonowanie SEO", "desc": "Lokalne SEO i Google My Business" },
+    "ads": { "title": "Kampanie reklamowe", "desc": "Google Ads, Meta Ads, TikTok" },
+    "automation": { "title": "Automatyzacje", "desc": "n8n, Make, Zapier — oszczędź czas" },
+    "ai": { "title": "Agenci AI", "desc": "Chatboty, asystenci głosowi, RAG" }
+  },
+  "hero": {
+    "subtitle": "Pixel Marketing • Strony & Marketing",
+    "title_1": "Tworzymy strony,",
+    "title_2": "ktore",
+    "title_highlight": "sprzedaja",
+    "description": "Projektujemy nowoczesne strony internetowe, sklepy e-commerce i automatyzacje, ktore zamieniaja odwiedzajacych w klientow.",
+    "cta_primary": "Porozmawiajmy",
+    "cta_secondary": "Obejrzyj jak działam"
+  },
+  "services_section": {
+    "subtitle": "Co robimy",
+    "title": "W czym mogę",
+    "title_highlight": "Ci pomóc",
+    "cards": {
+      "websites": { "title": "Strony internetowe", "desc": "Firmowe, landing page, wizytówki. Nowoczesny design, szybkie ładowanie i responsywność na każdym urządzeniu." },
+      "ecommerce": { "title": "Sklepy e-commerce", "desc": "WooCommerce, Shopify, dedykowane. Płatności online, zarządzanie produktami i integracje z kurierami." },
+      "seo": { "title": "Pozycjonowanie SEO", "desc": "Google My Business, SEO lokalne, optymalizacja treści. Wyżej w wynikach = więcej klientów." },
+      "ads": { "title": "Kampanie reklamowe", "desc": "Google Ads, Facebook, Instagram, TikTok. Precyzyjne targetowanie i optymalizacja budżetu." },
+      "automation": { "title": "Automatyzacje", "desc": "n8n, Make, Zapier. Automatyczne maile, CRM, integracje systemów — oszczędzaj czas i pieniądze." },
+      "ai": { "title": "Agenci AI", "desc": "Chatboty, asystenci głosowi, automatyzacja CRM. Sztuczna inteligencja pracująca dla Twojej firmy 24/7." }
+    }
+  },
+  "stats": {
+    "projects": "Zrealizowanych projektów",
+    "clients": "Zadowolonych klientów",
+    "experience": "Lat doświadczenia",
+    "engagement": "Zaangażowania"
+  },
+  "pricing": {
+    "subtitle": "Cennik",
+    "title": "Wybierz",
+    "title_highlight": "pakiet",
+    "description": "Wszystkie ceny netto. Bez ukrytych kosztow — wycena = cena koncowa.",
+    "filters": {
+      "strony": "Strony WWW",
+      "sklepy": "Sklepy e-commerce",
+      "seo": "SEO",
+      "kampanie": "Kampanie",
+      "automatyzacje": "Automatyzacje",
+      "ai": "Agenci AI"
+    },
+    "recommended": "Polecany",
+    "details": "Szczegoly",
+    "details_title": "Szczegoly pakietu",
+    "choose": "Wybierz"
+  },
+  "process": {
+    "subtitle": "Jak pracuję",
+    "title": "Proces",
+    "title_highlight": "współpracy",
+    "steps": {
+      "1": { "title": "Rozmowa", "desc": "Poznaję Twój biznes, cele i potrzeby. Doradzam najlepsze rozwiązanie — bez zobowiązań." },
+      "2": { "title": "Oferta i umowa", "desc": "Przedstawiam ofertę dopasowaną do Twoich potrzeb. Po akceptacji podpisujemy umowę z zadatkiem i ruszamy." },
+      "3": { "title": "Realizacja i odbiór", "desc": "Realizuję projekt z regularnymi statusami. Po rundach poprawek i Twoim odbiorze — finalna płatność." }
+    }
+  },
+  "cta": {
+    "title": "Gotowy na",
+    "title_highlight": "nową stronę",
+    "description": "Porozmawiajmy o Twoim projekcie. Bezpłatna konsultacja, konkretne rekomendacje i wycena w 24h.",
+    "primary": "Napisz do mnie",
+    "secondary": "Umów rozmowę"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "form": {
+      "name": "Imię i nazwisko",
+      "email": "Email",
+      "phone": "Telefon (opcjonalnie)",
+      "message": "Wiadomość",
+      "submit": "Wyślij wiadomość",
+      "sending": "Wysyłanie...",
+      "success": "Wiadomość wysłana!",
+      "error": "Nie udało się wysłać wiadomości."
+    }
+  },
+  "footer": {
+    "description": "Tworzymy strony internetowe, sklepy e-commerce i automatyzacje, które pomagają Twojemu biznesowi rosnąć.",
+    "nav_title": "Nawigacja",
+    "services_title": "Usługi",
+    "contact_title": "Kontakt",
+    "copyright": "Wszelkie prawa zastrzeżone.",
+    "quick_call": "Szybkie polaczenie",
+    "quick_message": "Szybka wiadomosc",
+    "book_meeting": "Zarezerwuj termin"
+  },
+  "meta": {
+    "home_title": "Pixel Marketing – Strony internetowe, SEO i marketing dla firm",
+    "home_description": "Pomagamy firmom z całej Polski zdobywać klientów przez lokalne SEO, strony www, sklepy e-commerce i automatyzacje. Bezpłatna wycena w 24h.",
+    "about_title": "O mnie – Paweł Worwa | Pixel Marketing",
+    "about_description": "Jestem Paweł Worwa — tworzę strony internetowe i prowadzę marketing cyfrowy od ponad 5 lat. Specjalizuję się w SEO, automatyzacjach i AI.",
+    "services_title": "Usługi – Strony, SEO, Sklepy, Automatyzacje | Pixel Marketing",
+    "services_description": "Strony internetowe, sklepy e-commerce, pozycjonowanie SEO, kampanie reklamowe, automatyzacje i agenci AI. Kompleksowa obsługa online.",
+    "services_websites_title": "Strony internetowe – nowoczesne strony firmowe | Pixel Marketing",
+    "services_websites_description": "Projektuję responsywne strony firmowe, landing page i wizytówki. Szybkie ładowanie, SEO, formularz kontaktowy. Od 2 500 zł netto.",
+    "services_ecommerce_title": "Sklepy internetowe – WooCommerce i Shopify | Pixel Marketing",
+    "services_ecommerce_description": "Tworzę sklepy online na WooCommerce i Shopify. Płatności, integracje z kurierami, optymalizacja konwersji. Od 5 000 zł netto.",
+    "services_seo_title": "Pozycjonowanie SEO – lokalne SEO i Google | Pixel Marketing",
+    "services_seo_description": "Pozycjonowanie lokalne, Google My Business, optymalizacja treści. Wyżej w Google = więcej klientów z Twojego miasta.",
+    "services_ads_title": "Kampanie reklamowe – Google Ads, Meta Ads | Pixel Marketing",
+    "services_ads_description": "Prowadzę kampanie Google Ads, Facebook, Instagram i TikTok. Precyzyjne targetowanie i optymalizacja budżetu reklamowego.",
+    "services_automation_title": "Automatyzacje biznesowe – n8n, Make, Zapier | Pixel Marketing",
+    "services_automation_description": "Automatyzuję procesy biznesowe: maile, CRM, integracje systemów. Oszczędź czas i pieniądze dzięki n8n, Make i Zapier.",
+    "services_ai_title": "Agenci AI – chatboty i asystenci głosowi | Pixel Marketing",
+    "services_ai_description": "Wdrażam chatboty, asystentów głosowych i automatyzację CRM z AI. Sztuczna inteligencja pracująca dla Twojej firmy 24/7.",
+    "contact_title": "Kontakt – napisz lub zadzwoń | Pixel Marketing",
+    "contact_description": "Skontaktuj się z Pixel Marketing. Bezpłatna wycena w 24h, rozmowa telefoniczna lub konsultacja online. Tel: +48 537 163 074.",
+    "thankyou_title": "Dziękujemy za wiadomość – Pixel Marketing",
+    "case_study_title": "Case Study – zrealizowane projekty | Pixel Marketing",
+    "case_study_description": "Zobacz projekty, które zrealizowaliśmy: strony internetowe, sklepy, SEO i automatyzacje. Konkretne efekty dla klientów z całej Polski.",
+    "privacy_title": "Polityka prywatności – Pixel Marketing",
+    "privacy_description": "Polityka prywatności serwisu pixelmarketing.pl. Informacje o przetwarzaniu danych osobowych i plikach cookies.",
+    "consultation_title": "Bezpłatna konsultacja marketingowa | Pixel Marketing",
+    "consultation_description": "Umów bezpłatną konsultację z Pixel Marketing. Porozmawiamy o Twojej stronie, SEO i strategii marketingowej."
+  },
+  "case_study": {
+    "subtitle": "Nasze realizacje",
+    "description": "Zobacz projekty, które zrealizowaliśmy. Każda realizacja to konkretny efekt — od pomysłu do wdrożenia.",
+    "filter_all": "Wszystkie",
+    "filter_websites": "Strony WWW",
+    "filter_ecommerce": "E-commerce",
+    "filter_seo": "SEO",
+    "filter_automation": "Automatyzacje",
+    "view_project": "Zobacz projekt",
+    "placeholder_desc": "Opis realizacji pojawi się tutaj. Dodaj zdjęcia, opis wyzwań i rezultatów.",
+    "no_projects": "Brak projektów w tej kategorii.",
+    "cta_title": "Chcesz podobny",
+    "cta_highlight": "efekt",
+    "cta_after": "?",
+    "cta_desc": "Porozmawiajmy o Twoim projekcie. Darmowa konsultacja i wycena w 24h."
+  },
+  "thankyou": {
+    "title": "Dziękujemy!",
+    "description": "Twoja wiadomość została wysłana. Odezwę się w ciągu 24 godzin.",
+    "back": "Wróć na stronę główną"
+  }
+}

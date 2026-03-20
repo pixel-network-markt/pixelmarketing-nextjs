@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "services": "Leistungen",
+    "contact": "Kontakt",
+    "case_study": "Case Study",
+    "cta": "Sprechen wir",
+    "allServices": "Alle Leistungen ansehen →",
+    "darkMode": "Dunkelmodus"
+  },
+  "services_menu": {
+    "websites": { "title": "Webseiten", "desc": "Moderne Firmenwebseiten und Landing Pages" },
+    "ecommerce": { "title": "E-Commerce", "desc": "WooCommerce & Shopify verkaufsbereit" },
+    "seo": { "title": "SEO", "desc": "Lokales SEO & Google My Business" },
+    "ads": { "title": "Werbekampagnen", "desc": "Google Ads, Meta Ads, TikTok" },
+    "automation": { "title": "Automatisierung", "desc": "n8n, Make, Zapier — Zeit sparen" },
+    "ai": { "title": "KI-Agenten", "desc": "Chatbots, Sprachassistenten, RAG" }
+  },
+  "hero": {
+    "subtitle": "Pixel Marketing • Webseiten & Marketing",
+    "title_1": "Wir erstellen Webseiten,",
+    "title_2": "die",
+    "title_highlight": "verkaufen",
+    "description": "Wir gestalten moderne Webseiten, E-Commerce-Shops und Automatisierungen, die Besucher in Kunden verwandeln.",
+    "cta_primary": "Sprechen wir",
+    "cta_secondary": "Leistungen ansehen"
+  },
+  "services_section": {
+    "subtitle": "Was wir tun",
+    "title": "Wie können wir",
+    "title_highlight": "Ihnen helfen",
+    "cards": {
+      "websites": { "title": "Webseiten", "desc": "Firmenseiten, Landing Pages, Portfolios. Modernes Design, schnelles Laden und responsiv auf jedem Gerät." },
+      "ecommerce": { "title": "E-Commerce-Shops", "desc": "WooCommerce, Shopify, individuell. Online-Zahlungen, Produktverwaltung und Kurierintegration." },
+      "seo": { "title": "SEO", "desc": "Google My Business, lokales SEO, Content-Optimierung. Höhere Rankings = mehr Kunden." },
+      "ads": { "title": "Werbekampagnen", "desc": "Google Ads, Facebook, Instagram, TikTok. Präzises Targeting und Budgetoptimierung." },
+      "automation": { "title": "Automatisierung", "desc": "n8n, Make, Zapier. Automatische E-Mails, CRM, Systemintegrationen — sparen Sie Zeit und Geld." },
+      "ai": { "title": "KI-Agenten", "desc": "Chatbots, Sprachassistenten, CRM-Automatisierung. Künstliche Intelligenz für Ihr Unternehmen 24/7." }
+    }
+  },
+  "stats": {
+    "projects": "Abgeschlossene Projekte",
+    "clients": "Zufriedene Kunden",
+    "experience": "Jahre Erfahrung",
+    "engagement": "Engagement"
+  },
+  "pricing": {
+    "subtitle": "Preise",
+    "title": "Wählen Sie Ihr",
+    "title_highlight": "Paket",
+    "description": "Alle Preise netto. Keine versteckten Kosten — Angebot = Endpreis.",
+    "filters": {
+      "strony": "Webseiten",
+      "sklepy": "E-Commerce",
+      "seo": "SEO",
+      "kampanie": "Werbekampagnen",
+      "automatyzacje": "Automatisierung",
+      "ai": "KI-Agenten"
+    },
+    "recommended": "Empfohlen",
+    "details": "Details",
+    "details_title": "Paketdetails",
+    "choose": "Wählen"
+  },
+  "process": {
+    "subtitle": "Wie ich arbeite",
+    "title": "Zusammenarbeit",
+    "title_highlight": "Prozess",
+    "steps": {
+      "1": { "title": "Gespräch", "desc": "Ich lerne Ihr Unternehmen, Ihre Ziele und Bedürfnisse kennen. Ich empfehle die beste Lösung — unverbindlich." },
+      "2": { "title": "Angebot & Vertrag", "desc": "Ich präsentiere ein maßgeschneidertes Angebot. Nach Genehmigung unterzeichnen wir einen Vertrag mit Anzahlung und starten." },
+      "3": { "title": "Umsetzung & Abnahme", "desc": "Ich realisiere das Projekt mit regelmäßigen Updates. Nach Korrekturrunden und Ihrer Abnahme — Schlusszahlung." }
+    }
+  },
+  "cta": {
+    "title": "Bereit für eine",
+    "title_highlight": "neue Webseite",
+    "description": "Sprechen wir über Ihr Projekt. Kostenlose Beratung, konkrete Empfehlungen und ein Angebot innerhalb von 24 Stunden.",
+    "primary": "Kontakt aufnehmen",
+    "secondary": "Gespräch buchen"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "form": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "phone": "Telefon (optional)",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "sending": "Wird gesendet...",
+      "success": "Nachricht gesendet!",
+      "error": "Nachricht konnte nicht gesendet werden."
+    }
+  },
+  "footer": {
+    "description": "Wir erstellen Webseiten, E-Commerce-Shops und Automatisierungen, die Ihrem Unternehmen beim Wachstum helfen.",
+    "nav_title": "Navigation",
+    "services_title": "Leistungen",
+    "contact_title": "Kontakt",
+    "copyright": "Alle Rechte vorbehalten.",
+    "quick_call": "Schnellanruf",
+    "quick_message": "Schnellnachricht",
+    "book_meeting": "Termin buchen"
+  },
+  "meta": {
+    "home_title": "Pixel Marketing – Webseiten & Marketing",
+    "home_description": "Pixel Marketing – wir erstellen Webseiten, E-Commerce-Shops, SEO, Werbekampagnen und Automatisierungen für Ihr Unternehmen.",
+    "about_title": "Über mich – Pixel Marketing",
+    "services_title": "Leistungen – Pixel Marketing",
+    "contact_title": "Kontakt – Pixel Marketing",
+    "thankyou_title": "Danke – Pixel Marketing",
+    "case_study_title": "Case Study – Pixel Marketing"
+  },
+  "case_study": {
+    "subtitle": "Unsere Projekte",
+    "description": "Sehen Sie die Projekte, die wir umgesetzt haben. Jede Fallstudie ist ein konkretes Ergebnis — vom Konzept bis zur Umsetzung.",
+    "filter_all": "Alle",
+    "filter_websites": "Webseiten",
+    "filter_ecommerce": "E-Commerce",
+    "filter_seo": "SEO",
+    "filter_automation": "Automatisierung",
+    "view_project": "Projekt ansehen",
+    "placeholder_desc": "Projektbeschreibung erscheint hier. Fügen Sie Bilder, Herausforderungen und Ergebnisse hinzu.",
+    "no_projects": "Keine Projekte in dieser Kategorie.",
+    "cta_title": "Wollen Sie ein ähnliches",
+    "cta_highlight": "Ergebnis",
+    "cta_after": "?",
+    "cta_desc": "Sprechen wir über Ihr Projekt. Kostenlose Beratung und Angebot innerhalb von 24 Stunden."
+  },
+  "thankyou": {
+    "title": "Vielen Dank!",
+    "description": "Ihre Nachricht wurde gesendet. Ich melde mich innerhalb von 24 Stunden.",
+    "back": "Zurück zur Startseite"
+  }
+}

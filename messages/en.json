@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "case_study": "Case Study",
+    "cta": "Let's talk",
+    "allServices": "View all services →",
+    "darkMode": "Dark mode"
+  },
+  "services_menu": {
+    "websites": { "title": "Websites", "desc": "Modern business sites and landing pages" },
+    "ecommerce": { "title": "E-commerce", "desc": "WooCommerce & Shopify ready to sell" },
+    "seo": { "title": "SEO", "desc": "Local SEO & Google My Business" },
+    "ads": { "title": "Ad campaigns", "desc": "Google Ads, Meta Ads, TikTok" },
+    "automation": { "title": "Automation", "desc": "n8n, Make, Zapier — save time" },
+    "ai": { "title": "AI Agents", "desc": "Chatbots, voice assistants, RAG" }
+  },
+  "hero": {
+    "subtitle": "Pixel Marketing • Websites & Marketing",
+    "title_1": "We build websites",
+    "title_2": "that",
+    "title_highlight": "sell",
+    "description": "We design modern websites, e-commerce stores and automations that turn visitors into customers.",
+    "cta_primary": "Let's talk",
+    "cta_secondary": "View services"
+  },
+  "services_section": {
+    "subtitle": "What we do",
+    "title": "How can we",
+    "title_highlight": "help you",
+    "cards": {
+      "websites": { "title": "Websites", "desc": "Business sites, landing pages, portfolios. Modern design, fast loading and responsive on every device." },
+      "ecommerce": { "title": "E-commerce stores", "desc": "WooCommerce, Shopify, custom. Online payments, product management and courier integrations." },
+      "seo": { "title": "SEO", "desc": "Google My Business, local SEO, content optimization. Higher rankings = more customers." },
+      "ads": { "title": "Ad campaigns", "desc": "Google Ads, Facebook, Instagram, TikTok. Precise targeting and budget optimization." },
+      "automation": { "title": "Automation", "desc": "n8n, Make, Zapier. Automated emails, CRM, system integrations — save time and money." },
+      "ai": { "title": "AI Agents", "desc": "Chatbots, voice assistants, CRM automation. Artificial intelligence working for your business 24/7." }
+    }
+  },
+  "stats": {
+    "projects": "Completed projects",
+    "clients": "Happy clients",
+    "experience": "Years of experience",
+    "engagement": "Engagement"
+  },
+  "pricing": {
+    "subtitle": "Pricing",
+    "title": "Choose your",
+    "title_highlight": "plan",
+    "description": "All prices are net. No hidden costs — quote = final price.",
+    "filters": {
+      "strony": "Websites",
+      "sklepy": "E-commerce",
+      "seo": "SEO",
+      "kampanie": "Ad campaigns",
+      "automatyzacje": "Automation",
+      "ai": "AI Agents"
+    },
+    "recommended": "Recommended",
+    "details": "Details",
+    "details_title": "Package details",
+    "choose": "Choose"
+  },
+  "process": {
+    "subtitle": "How I work",
+    "title": "Collaboration",
+    "title_highlight": "process",
+    "steps": {
+      "1": { "title": "Consultation", "desc": "I learn about your business, goals and needs. I recommend the best solution — no strings attached." },
+      "2": { "title": "Proposal & contract", "desc": "I present a tailored proposal. After approval, we sign a contract with a deposit and get started." },
+      "3": { "title": "Delivery & handoff", "desc": "I build the project with regular updates. After revision rounds and your approval — final payment." }
+    }
+  },
+  "cta": {
+    "title": "Ready for a",
+    "title_highlight": "new website",
+    "description": "Let's talk about your project. Free consultation, specific recommendations and a quote within 24h.",
+    "primary": "Get in touch",
+    "secondary": "Book a call"
+  },
+  "contact": {
+    "title": "Contact",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "message": "Message",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent!",
+      "error": "Failed to send message."
+    }
+  },
+  "footer": {
+    "description": "We create websites, e-commerce stores and automations that help your business grow.",
+    "nav_title": "Navigation",
+    "services_title": "Services",
+    "contact_title": "Contact",
+    "copyright": "All rights reserved.",
+    "quick_call": "Quick call",
+    "quick_message": "Quick message",
+    "book_meeting": "Book a meeting"
+  },
+  "meta": {
+    "home_title": "Pixel Marketing – Websites & Marketing",
+    "home_description": "Pixel Marketing – we create websites, e-commerce stores, SEO, ad campaigns and automations for your business.",
+    "about_title": "About – Pixel Marketing",
+    "services_title": "Services – Pixel Marketing",
+    "contact_title": "Contact – Pixel Marketing",
+    "thankyou_title": "Thank you – Pixel Marketing",
+    "case_study_title": "Case Study – Pixel Marketing"
+  },
+  "case_study": {
+    "subtitle": "Our work",
+    "description": "See the projects we've delivered. Each case study is a real result — from concept to deployment.",
+    "filter_all": "All",
+    "filter_websites": "Websites",
+    "filter_ecommerce": "E-commerce",
+    "filter_seo": "SEO",
+    "filter_automation": "Automation",
+    "view_project": "View project",
+    "placeholder_desc": "Project description will appear here. Add images, challenges and results.",
+    "no_projects": "No projects in this category.",
+    "cta_title": "Want a similar",
+    "cta_highlight": "result",
+    "cta_after": "?",
+    "cta_desc": "Let's talk about your project. Free consultation and a quote within 24h."
+  },
+  "thankyou": {
+    "title": "Thank you!",
+    "description": "Your message has been sent. I'll get back to you within 24 hours.",
+    "back": "Back to homepage"
+  }
+}
